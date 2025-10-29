@@ -1,6 +1,8 @@
 from flask import Flask
 import mysql.connector
 
+print("Feature DB branch running")
+
 app = Flask(__name__)
 
 @app.route('/')
